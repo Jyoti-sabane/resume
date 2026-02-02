@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jyoti Sidramappa Sabane - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .resume-container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            margin-top: 20px;
+            position: relative;
+        }
+        
+        /* Profile Picture */
+        .profile-pic {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid #3498db;
+            overflow: hidden;
+            background-color: #f0f8ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+        }
+        
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        header {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            padding-right: 200px; /* Space for profile picture */
+            position: relative;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 5px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            font-size: 15px;
+        }
+        
+        .contact-item i {
+            margin-right: 8px;
+            color: #3498db;
+            width: 20px;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        .section-content {
+            padding-left: 15px;
+        }
+        
+        .education-item, .certification-item, .project-item {
+            margin-bottom: 20px;
+        }
+        
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .item-title {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .item-subtitle {
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .skill-category {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .skill-list {
+            list-style-type: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        
+        .skill-list li {
+            background-color: #ecf0f1;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .hobbies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .hobby-tag {
+            background-color: #e8f4fc;
+            color: #2980b9;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .profile-pic {
+                width: 120px;
+                height: 120px;
+                top: 30px;
+                right: 30px;
+            }
+            
+            header {
+                padding-right: 140px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .resume-container {
+                padding: 25px;
+            }
+            
+            .profile-pic {
+                position: relative;
+                top: 0;
+                right: 0;
+                width: 120px;
+                height: 120px;
+                margin: 0 auto 20px;
+                display: block;
+            }
+            
+            header {
+                padding-right: 0;
+                text-align: center;
+                padding-bottom: 30px;
+            }
+            
+            h1 {
+                font-size: 28px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+            }
+            
+            .item-header {
+                flex-direction: column;
+            }
+            
+            .skills-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .skill-category {
+                min-width: 100%;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .resume-container {
+                padding: 20px 15px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            h2 {
+                font-size: 20px;
+            }
+            
+            .profile-pic {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .contact-item {
+                font-size: 14px;
+            }
+            
+            .section-content {
+                padding-left: 0;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 22px;
+            }
+            
+            .profile-pic {
+                width: 90px;
+                height: 90px;
+                border-width: 3px;
+            }
+            
+            .contact-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-item i {
+                margin-right: 0;
+                margin-bottom: 5px;
+            }
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .resume-container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            
+            .profile-pic {
+                width: 100px;
+                height: 100px;
+                top: 20px;
+                right: 20px;
+            }
+            
+            header {
+                padding-right: 120px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Profile Picture -->
+        <div class="profile-pic">
+            <img id="profileImage" src="photo.jpeg" alt="Jyoti Sabane">
+        </div>
+        
+        <header>
+            <h1>Jyoti Sidramappa Sabane</h1>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-female"></i>
+                    <span>Female</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>jyotisabane7@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>9021158626</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>At/pt: Ankalage Ta. Akkalkot Dist.Solapur</span>
+                </div>
+            </div>
+        </header>
+        
+        <section>
+            <h2>Objective</h2>
+            <div class="section-content">
+                <p>Passionate and detail-oriented Computer Science undergraduate with strong foundations in Java programming, Data Structures & Algorithms, and problem-solving. Seeking an entry-level Software Developer role to apply my skills in building efficient and scalable solutions.</p>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Education</h2>
+            <div class="section-content">
+                <div class="education-item">
+                    <div class="item-header">
+                        <div class="item-title">Walchand Institute of Technology, Solapur</div>
+                    </div>
+                    <div class="item-subtitle">B.Tech in Information Technology (Appearing)</div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="item-header">
+                        <div class="item-title">Shri Siddheshwar Women's Polytechnic, Solapur</div>
+                    </div>
+                    <div class="item-subtitle">Diploma - 91.77%</div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="item-header">
+                        <div class="item-title">S.V. Bhavi Vidyalay, Guddewadi</div>
+                    </div>
+                    <div class="item-subtitle">SSC - 91.60%</div>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Skills</h2>
+            <div class="section-content">
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3>Technical</h3>
+                        <ul class="skill-list">
+                            <li>C</li>
+                            <li>C++</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>Mobile Application Development</li>
+                            <li>Java</li>
+                            <li>Python</li>
+                            <li>DBMS (SQL)</li>
+                            <li>PHP</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Non-Technical</h3>
+                        <ul class="skill-list">
+                            <li>Teamwork</li>
+                            <li>Good Communication</li>
+                            <li>Good Listener</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+</section>
+        
+        <section>
+            <h2>Certifications</h2>
+            <div class="section-content">
+                <div class="certification-item">
+                    <div class="item-title">Java Programming</div>
+                    <div class="item-subtitle">Infosys Springboard</div>
+                </div>
+                
+                <div class="certification-item">
+                    <div class="item-title">Industrial Training in Web Development</div>
+                    <div class="item-subtitle">Vertex Infosys, Solapur (July 2022 - August 2022)</div>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Projects</h2>
+            <div class="section-content">
+                <div class="project-item">
+                    <div class="item-title">Used Medicine Donation System</div>
+                    <div class="item-subtitle">Duration: August 2022 - February 2023</div>
+                    <p>Developed a website for medicine donation. The project was shortlisted for DIPEX-23.</p>
+                </div>
+                
+                <div class="project-item">
+                    <div class="item-title">Cafe Landing Page</div>
+                    <div class="item-subtitle">HTML/CSS</div>
+                    <p>Designed a responsive landing page for a fictional cafe using HTML5, CSS3, and basic JavaScript.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Hobbies</h2>
+            <div class="section-content">
+                <div class="hobbies">
+                    <div class="hobby-tag">Listening to Music</div>
+                    <div class="hobby-tag">Travelling</div>
+                    <div class="hobby-tag">Coding</div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
